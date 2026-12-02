@@ -1,0 +1,34 @@
+﻿memory,stage,success,ci_lo,ci_hi,confusion,lost,episodes,models,train_min,efficiency,train_min_measured,group,tag,runs
+기억 없음,없음,5,2,11,7,66,100,1,43.3,7,41.2,one,S_none_none,runs/stack/d300_none_none
+기억 없음,단계 입력,7,3,14,0,62,100,1,43.3,10,44.0,one,S_stagein_none,runs/stack/d300_stagein_none
+기억 없음,단계 분할,3,1,8,0,69,100,6,165.6,1,164.9,split,S_split_none,runs/stack/d300_split_r0_none runs/stack/d300_split_r1_none runs/stack/d300_split_r2_none runs/stack/d300_split_r3_none runs/stack/d300_split_r4_none runs/stack/d300_split_r5_none
+관절 1초,없음,42,33,52,6,43,100,1,43.3,58,41.5,one,S_none_q1s_n10,runs/stack/d300_none_q1s_n10
+관절 1초,단계 입력,36,27,46,0,52,100,1,43.3,50,44.9,one,S_stagein_q1s_n10,runs/stack/d300_stagein_q1s_n10
+관절 1초,단계 분할,39,30,49,0,60,100,6,165.6,14,165.8,split,S_split_q1s_n10,runs/stack/d300_split_r0_q1s_n10 runs/stack/d300_split_r1_q1s_n10 runs/stack/d300_split_r2_q1s_n10 runs/stack/d300_split_r3_q1s_n10 runs/stack/d300_split_r4_q1s_n10 runs/stack/d300_split_r5_q1s_n10
+관절 2초,없음,72,63,80,1,25,100,1,43.3,100,41.5,one,S_none_q2s_n10,runs/stack/d300_none_q2s_n10
+관절 2초,단계 입력,73,64,81,0,20,100,1,43.3,101,44.7,one,S_stagein_q2s_n10,runs/stack/d300_stagein_q2s_n10
+관절 2초,단계 분할,84,76,90,0,12,100,6,165.6,30,165.8,split,S_split_q2s_n10,runs/stack/d300_split_r0_q2s_n10 runs/stack/d300_split_r1_q2s_n10 runs/stack/d300_split_r2_q2s_n10 runs/stack/d300_split_r3_q2s_n10 runs/stack/d300_split_r4_q2s_n10 runs/stack/d300_split_r5_q2s_n10
+관절 3초,없음,75,66,82,0,24,100,1,43.3,104,41.5,one,S_none_q3s_n10,runs/stack/d300_none_q3s_n10
+관절 3초,단계 입력,76,67,83,0,23,100,1,43.3,105,44.5,one,S_stagein_q3s_n10,runs/stack/d300_stagein_q3s_n10
+관절 3초,단계 분할,79,70,86,0,17,100,6,165.6,29,165.6,split,S_split_q3s_n10,runs/stack/d300_split_r0_q3s_n10 runs/stack/d300_split_r1_q3s_n10 runs/stack/d300_split_r2_q3s_n10 runs/stack/d300_split_r3_q3s_n10 runs/stack/d300_split_r4_q3s_n10 runs/stack/d300_split_r5_q3s_n10
+관절 4초,없음,79,70,86,0,21,100,1,43.3,109,44.5,one,S_none_q4s_n10,runs/stack/d300_none_q4s_n10
+관절 4초,단계 입력,68,58,76,0,32,100,1,43.3,94,44.8,one,S_stagein_q4s_n10,runs/stack/d300_stagein_q4s_n10
+관절 4초,단계 분할,76,67,83,0,21,100,6,165.6,28,166.1,split,S_split_q4s_n10,runs/stack/d300_split_r0_q4s_n10 runs/stack/d300_split_r1_q4s_n10 runs/stack/d300_split_r2_q4s_n10 runs/stack/d300_split_r3_q4s_n10 runs/stack/d300_split_r4_q4s_n10 runs/stack/d300_split_r5_q4s_n10
+관절 8초,없음,51,41,61,0,49,100,1,43.3,71,41.5,one,S_none_q8s_n10,runs/stack/d300_none_q8s_n10
+관절 8초,단계 입력,64,54,73,0,36,100,1,43.3,89,44.9,one,S_stagein_q8s_n10,runs/stack/d300_stagein_q8s_n10
+관절 8초,단계 분할,78,69,85,0,20,100,6,165.6,28,165.6,split,S_split_q8s_n10,runs/stack/d300_split_r0_q8s_n10 runs/stack/d300_split_r1_q8s_n10 runs/stack/d300_split_r2_q8s_n10 runs/stack/d300_split_r3_q8s_n10 runs/stack/d300_split_r4_q8s_n10 runs/stack/d300_split_r5_q8s_n10
+이미지 1초,없음,42,33,52,7,39,100,1,50.1,50,48.6,one_img,S_none_img1s,runs/stack/d300_none_img1s
+이미지 1초,단계 입력,52,42,62,0,40,100,1,50.1,62,52.5,one_img,S_stagein_img1s,runs/stack/d300_stagein_img1s
+이미지 1초,단계 분할,81,72,87,0,14,100,6,190.9,25,190.8,split_img,S_split_img1s,runs/stack/d300_split_r0_img1s runs/stack/d300_split_r1_img1s runs/stack/d300_split_r2_img1s runs/stack/d300_split_r3_img1s runs/stack/d300_split_r4_img1s runs/stack/d300_split_r5_img1s
+이미지 2초,없음,79,70,86,0,18,100,1,50.1,95,47.8,one_img,S_none_img2s,runs/stack/d300_none_img2s
+이미지 2초,단계 입력,87,79,92,0,8,100,1,50.1,104,52.1,one_img,S_stagein_img2s,runs/stack/d300_stagein_img2s
+이미지 2초,단계 분할,84,76,90,0,14,100,6,190.9,26,191.3,split_img,S_split_img2s,runs/stack/d300_split_r0_img2s runs/stack/d300_split_r1_img2s runs/stack/d300_split_r2_img2s runs/stack/d300_split_r3_img2s runs/stack/d300_split_r4_img2s runs/stack/d300_split_r5_img2s
+이미지 3초,없음,83,74,89,0,17,100,1,50.1,99,47.8,one_img,S_none_img3s,runs/stack/d300_none_img3s
+이미지 3초,단계 입력,88,80,93,0,12,100,1,50.1,105,51.8,one_img,S_stagein_img3s,runs/stack/d300_stagein_img3s
+이미지 3초,단계 분할,88,80,93,0,7,100,6,190.9,28,190.8,split_img,S_split_img3s,runs/stack/d300_split_r0_img3s runs/stack/d300_split_r1_img3s runs/stack/d300_split_r2_img3s runs/stack/d300_split_r3_img3s runs/stack/d300_split_r4_img3s runs/stack/d300_split_r5_img3s
+이미지 4초,없음,64,54,73,0,35,100,1,50.1,77,47.9,one_img,S_none_img4s,runs/stack/d300_none_img4s
+이미지 4초,단계 입력,74,65,82,0,23,100,1,50.1,89,52.2,one_img,S_stagein_img4s,runs/stack/d300_stagein_img4s
+이미지 4초,단계 분할,89,81,94,0,7,100,6,190.9,28,190.7,split_img,S_split_img4s,runs/stack/d300_split_r0_img4s runs/stack/d300_split_r1_img4s runs/stack/d300_split_r2_img4s runs/stack/d300_split_r3_img4s runs/stack/d300_split_r4_img4s runs/stack/d300_split_r5_img4s
+이미지 8초,없음,61,51,70,0,32,100,1,50.1,73,47.9,one_img,S_none_img8s,runs/stack/d300_none_img8s
+이미지 8초,단계 입력,54,44,63,0,34,100,1,50.1,65,52.7,one_img,S_stagein_img8s,runs/stack/d300_stagein_img8s
+이미지 8초,단계 분할,2,1,7,0,40,100,6,190.9,1,191.2,split_img,S_split_img8s,runs/stack/d300_split_r0_img8s runs/stack/d300_split_r1_img8s runs/stack/d300_split_r2_img8s runs/stack/d300_split_r3_img8s runs/stack/d300_split_r4_img8s runs/stack/d300_split_r5_img8s

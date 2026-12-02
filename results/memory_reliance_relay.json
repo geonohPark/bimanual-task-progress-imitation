@@ -1,0 +1,79 @@
+{
+ "d300_none_none": {
+  "normal": 0.020267005544155836,
+  "image_swapped": 0.22513084784150122,
+  "memory_swapped": NaN,
+  "image_reliance": 10.108244252018752,
+  "memory_reliance": null
+ },
+ "d300_none_q1s_n10": {
+  "normal": 0.01664104445371777,
+  "image_swapped": 0.09729956742376089,
+  "memory_swapped": 0.335738031566143,
+  "image_reliance": 4.8469627729420095,
+  "memory_reliance": 19.175298040931313
+ },
+ "d300_none_q2s_n10": {
+  "normal": 0.013720649038441479,
+  "image_swapped": 0.06997221820056439,
+  "memory_swapped": 0.34005911871790884,
+  "image_reliance": 4.0997746538462945,
+  "memory_reliance": 23.78447759760904
+ },
+ "d300_none_q3s_n10": {
+  "normal": 0.013038454530760645,
+  "image_swapped": 0.05414811717346311,
+  "memory_swapped": 0.37481855824589727,
+  "image_reliance": 3.1529551716206496,
+  "memory_reliance": 27.747161510715557
+ },
+ "d300_none_q4s_n10": {
+  "normal": 0.01307090709451586,
+  "image_swapped": 0.051669819839298727,
+  "memory_swapped": 0.37766513004899027,
+  "image_reliance": 2.953040096274401,
+  "memory_reliance": 27.893567012456742
+ },
+ "d300_none_q8s_n10": {
+  "normal": 0.013433164265006781,
+  "image_swapped": 0.04868660727515817,
+  "memory_swapped": 0.36554659605026246,
+  "image_reliance": 2.624358811868783,
+  "memory_reliance": 26.212247899216614
+ },
+ "d300_none_q8s_n20": {
+  "normal": 0.013699186570011079,
+  "image_swapped": 0.04639380443841219,
+  "memory_swapped": 0.37781435176730155,
+  "image_reliance": 2.3866101612173805,
+  "memory_reliance": 26.57932741746695
+ },
+ "d300_none_img1s": {
+  "normal": 0.014425940369255841,
+  "image_swapped": 0.11905620507895946,
+  "memory_swapped": 0.21707439385354518,
+  "image_reliance": 7.25292508020404,
+  "memory_reliance": 14.047503892097602
+ },
+ "d300_none_img2s": {
+  "normal": 0.013496326073072851,
+  "image_swapped": 0.10164839252829552,
+  "memory_swapped": 0.24655894041061402,
+  "image_reliance": 6.531560217050399,
+  "memory_reliance": 17.26859688152728
+ },
+ "d300_none_img3s": {
+  "normal": 0.014434628887102008,
+  "image_swapped": 0.102010253444314,
+  "memory_swapped": 0.2395106177777052,
+  "image_reliance": 6.0670506489754485,
+  "memory_reliance": 15.592779741758289
+ },
+ "d300_none_img4s": {
+  "normal": 0.0153248735005036,
+  "image_swapped": 0.10963461846113205,
+  "memory_swapped": 0.21751946918666362,
+  "image_reliance": 6.154030893470623,
+  "memory_reliance": 13.193883504455393
+ }
+}

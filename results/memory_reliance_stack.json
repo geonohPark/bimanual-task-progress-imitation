@@ -1,0 +1,72 @@
+{
+ "d300_none_none": {
+  "normal": 0.013965754327364266,
+  "image_swapped": 0.22608782202005387,
+  "memory_swapped": NaN,
+  "image_reliance": 15.188729711295377,
+  "memory_reliance": null
+ },
+ "d300_none_q1s_n10": {
+  "normal": 0.0101672547403723,
+  "image_swapped": 0.1087325737811625,
+  "memory_swapped": 0.29948329702019694,
+  "image_reliance": 9.694388658268334,
+  "memory_reliance": 28.45566966380844
+ },
+ "d300_none_q2s_n10": {
+  "normal": 0.008226993132848293,
+  "image_swapped": 0.07783720986917615,
+  "memory_swapped": 0.3635986462235451,
+  "image_reliance": 8.46119786564449,
+  "memory_reliance": 43.19581253468999
+ },
+ "d300_none_q3s_n10": {
+  "normal": 0.00786711584078148,
+  "image_swapped": 0.045708238147199154,
+  "memory_swapped": 0.4141773968935013,
+  "image_reliance": 4.810037512128298,
+  "memory_reliance": 51.64666305617269
+ },
+ "d300_none_q4s_n10": {
+  "normal": 0.007866027334239334,
+  "image_swapped": 0.04049097122624516,
+  "memory_swapped": 0.41556142792105677,
+  "image_reliance": 4.147575708260713,
+  "memory_reliance": 51.82989878667167
+ },
+ "d300_none_q8s_n10": {
+  "normal": 0.008068514871411026,
+  "image_swapped": 0.03715607379563153,
+  "memory_swapped": 0.42453329265117645,
+  "image_reliance": 3.6050697541979817,
+  "memory_reliance": 51.616038938642234
+ },
+ "d300_none_img1s": {
+  "normal": 0.009993801009841263,
+  "image_swapped": 0.12963204421103,
+  "memory_swapped": 0.21614378765225412,
+  "image_reliance": 11.971245283288766,
+  "memory_reliance": 20.627785808363544
+ },
+ "d300_none_img2s": {
+  "normal": 0.008368487772531807,
+  "image_swapped": 0.13157464526593685,
+  "memory_swapped": 0.2789256379008293,
+  "image_reliance": 14.722630998853713,
+  "memory_reliance": 32.33047086671467
+ },
+ "d300_none_img3s": {
+  "normal": 0.008431124489288778,
+  "image_swapped": 0.1166706882417202,
+  "memory_swapped": 0.2784003335982561,
+  "image_reliance": 12.838093410901841,
+  "memory_reliance": 32.020545948757665
+ },
+ "d300_none_img4s": {
+  "normal": 0.009530588472262024,
+  "image_swapped": 0.12758715804666282,
+  "memory_swapped": 0.24741023667156697,
+  "image_reliance": 12.387122780297828,
+  "memory_reliance": 24.95959707961724
+ }
+}

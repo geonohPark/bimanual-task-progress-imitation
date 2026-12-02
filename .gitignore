@@ -1,0 +1,28 @@
+# 데이터·모델 (용량이 커서 저장소에 올리지 않음)
+*.hdf5
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+data/
+outputs/
+checkpoints/
+*.mp4
+
+# 로그·임시 파일
+*.log
+*.bak*
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# 에디터·OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

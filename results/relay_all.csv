@@ -1,0 +1,74 @@
+﻿tag,episodes,seed,success,confusion,lost,reached_1,reached_2,reached_3,reached_4,stage_src,retry,ckpt,stage_ckpts
+A_mono,100,3000,0.0,0.73,0.33,0.94,0.04,0.03,0.0,,,archive/relay_side/runs/relay_mono/best.pt,
+D_stage_est,100,3000,0.02,0.58,0.37,0.96,0.08,0.02,0.02,est,,,archive/relay_side/runs/relay_r0/best.pt archive/relay_side/runs/relay_r1/best.pt archive/relay_side/runs/relay_r2/best.pt archive/relay_side/runs/relay_r3/best.pt
+D_stage_gt,100,3000,0.21,0.0,0.36,0.96,0.23,0.21,0.21,gt,,,archive/relay_side/runs/relay_r0/best.pt archive/relay_side/runs/relay_r1/best.pt archive/relay_side/runs/relay_r2/best.pt archive/relay_side/runs/relay_r3/best.pt
+E_stagein_est,100,3000,0.12,0.0,0.51,0.81,0.18,0.13,0.12,est,False,archive/relay_side/runs/relay_stagein/best.pt,
+E_stagein_gt,100,3000,0.18,0.0,0.53,0.78,0.2,0.18,0.18,gt,False,archive/relay_side/runs/relay_stagein/best.pt,
+D100_est,100,3000,0.16,0.0,0.39,0.98,0.21,0.18,0.16,est,False,,archive/relay_side/runs/relay_r0/best.pt archive/relay_side/runs/relay_r1/best.pt archive/relay_side/runs/relay_r2/best.pt archive/relay_side/runs/relay_r3/best.pt
+D300_est,100,3000,0.22,0.0,0.52,1.0,0.56,0.3,0.22,est,False,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+D300_est_retry,100,3000,0.26,0.0,0.61,0.99,0.57,0.32,0.26,est,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+E300_est,100,3000,0.25,0.0,0.54,0.85,0.37,0.31,0.25,est,False,runs/relay/d300_stagein_none/best.pt,
+E300_est_retry,100,3000,0.28,0.0,0.58,0.84,0.41,0.37,0.28,est,True,runs/relay/d300_stagein_none/best.pt,
+D60_est_retry,100,3000,0.18,0.01,0.58,0.97,0.36,0.22,0.18,est,True,,archive/relay_side/runs/relay_60r0/best.pt archive/relay_side/runs/relay_60r1/best.pt archive/relay_side/runs/relay_60r2/best.pt archive/relay_side/runs/relay_60r3/best.pt
+scr_m-0.05,48,3000,0.10416666666666667,0.0,0.125,1.0,0.5833333333333334,0.4375,0.10416666666666667,est,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+scr_m-0.2,48,3000,0.0,0.0,0.041666666666666664,0.1875,0.0,0.0,0.0,est,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+scr_m0.05,48,3000,0.08333333333333333,0.0,0.75,1.0,0.5208333333333334,0.20833333333333334,0.08333333333333333,est,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+D600_est_retry,100,3000,0.27,0.01,0.54,0.96,0.59,0.29,0.27,est,True,,archive/relay_side/runs/relay_600r0/best.pt archive/relay_side/runs/relay_600r1/best.pt archive/relay_side/runs/relay_600r2/best.pt archive/relay_side/runs/relay_600r3/best.pt
+E600_est_retry,100,3000,0.05,0.0,0.62,0.92,0.06,0.05,0.05,est,True,archive/relay_side/runs/relay_600stagein/best.pt,
+A300_retry,100,3000,0.01,0.77,0.41,1.0,0.01,0.01,0.01,,True,runs/relay/d300_none_none/best.pt,
+E600L_est_retry,100,3000,0.28,0.01,0.6,0.91,0.34,0.29,0.28,est,True,archive/relay_side/runs/relay_600stagein60/best.pt,
+D300_gt_retry,100,3000,0.28,0.0,0.53,1.0,0.58,0.34,0.28,gt,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+E300_gt_retry,100,3000,0.33,0.0,0.62,0.79,0.41,0.4,0.33,gt,True,runs/relay/d300_stagein_none/best.pt,
+C300_q1s_retry,100,3000,0.04,0.79,0.25,0.98,0.06,0.06,0.04,,True,runs/relay/d300_none_q1s_n10/best.pt,
+B300_img1s_retry,100,3000,0.48,0.41,0.22,0.96,0.89,0.89,0.49,,True,runs/relay/d300_none_img1s/best.pt,
+D300_est_stall,100,3000,0.31,0.0,0.53,1.0,0.56,0.36,0.31,est,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+E300_est_stall,100,3000,0.31,0.01,0.56,0.8,0.4,0.34,0.31,est,True,runs/relay/d300_stagein_none/best.pt,
+C300_q4s_retry,100,3000,0.89,0.01,0.1,0.99,0.93,0.92,0.89,,True,runs/relay/d300_none_q4s_n20/best.pt,
+B300_img3s_retry,100,3000,0.79,0.01,0.18,0.99,0.86,0.86,0.79,,True,runs/relay/d300_none_img3s_3f/best.pt,
+A300,100,3000,0.01,0.77,0.45,0.99,0.01,0.01,0.01,,False,runs/relay/d300_none_none/best.pt,
+F300_stagein_q4s_retry,100,3000,0.9,0.0,0.1,1.0,0.9,0.9,0.9,est,True,runs/relay/d300_stagein_q4s_n20/best.pt,
+F300_stagein_img1s_retry,100,3000,0.85,0.01,0.14,0.99,0.88,0.87,0.85,est,True,runs/relay/d300_stagein_img1s/best.pt,
+G300_stage_img1s_retry,100,3000,0.75,0.01,0.14,0.99,0.87,0.8,0.75,est,True,,runs/relay/d300_split_r0_img1s/best.pt runs/relay/d300_split_r1_img1s/best.pt runs/relay/d300_split_r2_img1s/best.pt runs/relay/d300_split_r3_img1s/best.pt
+F300_stagein_img1s_gt_retry,100,3000,0.85,0.0,0.14,1.0,0.87,0.86,0.85,gt,True,runs/relay/d300_stagein_img1s/best.pt,
+C300_q2s_n10,100,3000,0.77,0.05,0.21,0.98,0.81,0.79,0.77,,True,runs/relay/d300_none_q2s_n10/best.pt,
+C300_q4s_n10,100,3000,0.89,0.01,0.1,1.0,0.91,0.89,0.89,,True,runs/relay/d300_none_q4s_n10/best.pt,
+C300_q8s_n20,100,3000,0.85,0.0,0.14,0.99,0.85,0.85,0.85,,True,runs/relay/d300_none_q8s_n20/best.pt,
+C300_q8s_n10,100,3000,0.87,0.01,0.12,1.0,0.87,0.87,0.87,,True,runs/relay/d300_none_q8s_n10/best.pt,
+F300_stagein_q1s,100,3000,0.89,0.0,0.11,1.0,0.94,0.94,0.89,est,True,runs/relay/d300_stagein_q1s_n10/best.pt,
+B300_img2s,100,3000,0.82,0.01,0.17,0.98,0.89,0.89,0.82,,True,runs/relay/d300_none_img2s/best.pt,
+B300_img4s,100,3000,0.85,0.0,0.15,0.99,0.88,0.88,0.85,,True,runs/relay/d300_none_img4s/best.pt,
+G300_q4s_img1s,100,3000,0.84,0.0,0.16,0.99,0.89,0.87,0.84,,True,runs/relay/d300_none_q4s_n20+img1s/best.pt,
+T_C_q4s,200,4000,0.87,0.005,0.12,0.99,0.895,0.885,0.87,,True,runs/relay/d300_none_q4s_n20/best.pt,
+T_F_stagein_q4s,200,4000,0.88,0.005,0.115,0.99,0.89,0.885,0.88,est,True,runs/relay/d300_stagein_q4s_n20/best.pt,
+T_B_img1s,200,4000,0.455,0.41,0.235,0.98,0.865,0.86,0.46,,True,runs/relay/d300_none_img1s/best.pt,
+T_E_stagein,200,4000,0.3,0.005,0.575,0.81,0.375,0.34,0.3,est,True,runs/relay/d300_stagein_none/best.pt,
+T_D_stage,200,4000,0.225,0.0,0.63,0.965,0.525,0.26,0.225,est,True,,runs/relay/d300_split_r0_none/best.pt runs/relay/d300_split_r1_none/best.pt runs/relay/d300_split_r2_none/best.pt runs/relay/d300_split_r3_none/best.pt
+T_A_base,200,4000,0.005,0.72,0.495,0.96,0.02,0.005,0.005,,True,runs/relay/d300_none_none/best.pt,
+T_C_q1s,200,4000,0.085,0.73,0.25,0.995,0.11,0.1,0.085,,True,runs/relay/d300_none_q1s_n10/best.pt,
+T_B_img3s,200,4000,0.865,0.01,0.13,1.0,0.895,0.89,0.865,,True,runs/relay/d300_none_img3s_3f/best.pt,
+T_C_q4s_s1,200,4000,0.855,0.005,0.135,1.0,0.89,0.855,0.855,,True,runs/relay/d300_none_q4s_n20_seed1/best.pt,
+T_F_stagein_q4s_s1,200,4000,0.875,0.0,0.115,0.995,0.895,0.89,0.875,est,True,runs/relay/d300_stagein_q4s_n20_seed1/best.pt,
+T_C_q4s_s2,200,4000,0.875,0.005,0.11,0.995,0.915,0.91,0.875,,True,runs/relay/d300_none_q4s_n20_seed2/best.pt,
+T_F_stagein_q4s_s2,200,4000,0.885,0.0,0.105,0.995,0.9,0.9,0.885,est,True,runs/relay/d300_stagein_q4s_n20_seed2/best.pt,
+F300_stagein_q2s,100,3000,0.67,0.01,0.29,1.0,0.77,0.74,0.67,est,True,runs/relay/d300_stagein_q2s_n10/best.pt,
+F300_stagein_q8s,100,3000,0.86,0.0,0.14,1.0,0.91,0.87,0.86,est,True,runs/relay/d300_stagein_q8s_n10/best.pt,
+F300_stagein_img2s,100,3000,0.89,0.0,0.11,0.99,0.92,0.92,0.89,est,True,runs/relay/d300_stagein_img2s/best.pt,
+F300_stagein_img4s,100,3000,0.93,0.0,0.06,0.99,0.96,0.95,0.93,est,True,runs/relay/d300_stagein_img4s/best.pt,
+G300_split_q4s,100,3000,0.9,0.0,0.08,1.0,0.94,0.91,0.9,est,True,,runs/relay/d300_split_r0_q4s_n20/best.pt runs/relay/d300_split_r1_q4s_n20/best.pt runs/relay/d300_split_r2_q4s_n20/best.pt runs/relay/d300_split_r3_q4s_n20/best.pt
+G300_split_q1s,100,3000,0.85,0.0,0.13,0.99,0.91,0.88,0.85,est,True,,runs/relay/d300_split_r0_q1s_n10/best.pt runs/relay/d300_split_r1_q1s_n10/best.pt runs/relay/d300_split_r2_q1s_n10/best.pt runs/relay/d300_split_r3_q1s_n10/best.pt
+G300_split_q2s,100,3000,0.86,0.0,0.11,1.0,0.91,0.9,0.86,est,True,,runs/relay/d300_split_r0_q2s_n10/best.pt runs/relay/d300_split_r1_q2s_n10/best.pt runs/relay/d300_split_r2_q2s_n10/best.pt runs/relay/d300_split_r3_q2s_n10/best.pt
+G300_split_q8s,100,3000,0.81,0.01,0.15,0.98,0.88,0.82,0.81,est,True,,runs/relay/d300_split_r0_q8s_n10/best.pt runs/relay/d300_split_r1_q8s_n10/best.pt runs/relay/d300_split_r2_q8s_n10/best.pt runs/relay/d300_split_r3_q8s_n10/best.pt
+G300_split_img2s,100,3000,0.9,0.0,0.09,0.99,0.94,0.93,0.9,est,True,,runs/relay/d300_split_r0_img2s/best.pt runs/relay/d300_split_r1_img2s/best.pt runs/relay/d300_split_r2_img2s/best.pt runs/relay/d300_split_r3_img2s/best.pt
+G300_split_img4s,100,3000,0.82,0.0,0.17,0.99,0.85,0.82,0.82,est,True,,runs/relay/d300_split_r0_img4s/best.pt runs/relay/d300_split_r1_img4s/best.pt runs/relay/d300_split_r2_img4s/best.pt runs/relay/d300_split_r3_img4s/best.pt
+F300_stagein_q4s_stall,100,3000,0.82,0.0,0.16,0.99,0.88,0.86,0.82,est,True,runs/relay/d300_stagein_q4s_n20/best.pt,
+F300_stagein_img1s_stall,100,3000,0.82,0.0,0.18,0.99,0.88,0.87,0.82,est,True,runs/relay/d300_stagein_img1s/best.pt,
+G300_split_img1s_stall,100,3000,0.76,0.0,0.15,0.98,0.85,0.78,0.76,est,True,,runs/relay/d300_split_r0_img1s/best.pt runs/relay/d300_split_r1_img1s/best.pt runs/relay/d300_split_r2_img1s/best.pt runs/relay/d300_split_r3_img1s/best.pt
+C300_q3s_n10,100,3000,0.78,0.0,0.21,1.0,0.81,0.81,0.78,,True,runs/relay/d300_none_q3s_n10/best.pt,
+B300_img3s_1f,100,3000,0.86,0.0,0.14,1.0,0.88,0.88,0.86,,True,runs/relay/d300_none_img3s/best.pt,
+F300_stagein_q3s,100,3000,0.82,0.0,0.17,1.0,0.86,0.85,0.82,est,True,runs/relay/d300_stagein_q3s_n10/best.pt,
+F300_stagein_img3s,100,3000,0.89,0.0,0.1,1.0,0.91,0.9,0.89,est,True,runs/relay/d300_stagein_img3s/best.pt,
+G300_split_q3s,100,3000,0.91,0.0,0.08,0.99,0.95,0.95,0.91,est,True,,runs/relay/d300_split_r0_q3s_n10/best.pt runs/relay/d300_split_r1_q3s_n10/best.pt runs/relay/d300_split_r2_q3s_n10/best.pt runs/relay/d300_split_r3_q3s_n10/best.pt
+G300_split_img3s,100,3000,0.79,0.0,0.15,0.99,0.85,0.81,0.79,est,True,,runs/relay/d300_split_r0_img3s/best.pt runs/relay/d300_split_r1_img3s/best.pt runs/relay/d300_split_r2_img3s/best.pt runs/relay/d300_split_r3_img3s/best.pt
+R_none_img8s,100,3000,0.8,0.02,0.18,1.0,0.84,0.82,0.8,,True,runs/relay/d300_none_img8s/best.pt,
+R_stagein_img8s,100,3000,0.88,0.0,0.1,0.98,0.89,0.88,0.88,est,True,runs/relay/d300_stagein_img8s/best.pt,
+R_split_img8s,100,3000,0.31,0.0,0.54,0.95,0.4,0.32,0.31,est,True,,runs/relay/d300_split_r0_img8s/best.pt runs/relay/d300_split_r1_img8s/best.pt runs/relay/d300_split_r2_img8s/best.pt runs/relay/d300_split_r3_img8s/best.pt

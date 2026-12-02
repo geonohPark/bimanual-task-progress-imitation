@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>전자공학과 졸업논문 포스터</title>
+<style>
+  @page { size: 1079pt 1619pt; margin: 0; }
+  :root { --m: #84182A; --b: #2F5D8A; --ink: #1a1a1a; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1079pt; height: 1619pt; background: #fff; }
+  body { font-family: "Noto Sans CJK KR", sans-serif; color: var(--ink); font-size: 9.6pt; line-height: 1.42;
+         -webkit-print-color-adjust: exact; print-color-adjust: exact; position: relative; overflow: hidden; }
+  .topbar { position: absolute; top: 12pt; left: 0; right: 0; height: 22pt; background: var(--m); color: #fff;
+            font: italic 700 13pt "Liberation Sans", Arial, sans-serif; display: flex; justify-content: space-between;
+            align-items: center; padding: 0 9pt; }
+  .head { position: absolute; top: 46pt; left: 20pt; right: 20pt; height: 120pt; }
+  .head img { position: absolute; left: 4pt; top: 2pt; height: 96pt; }
+  .title { position: absolute; left: 130pt; right: 110pt; top: 4pt; text-align: center; }
+  .title h1 { font: 700 22.5pt/1.3 "Noto Serif CJK KR", "Liberation Serif", serif; }
+  .title .en { font: italic 700 12.5pt/1.3 "Liberation Serif", "Times New Roman", serif; color: #333; margin-top: 4pt; }
+  .authors { position: absolute; right: 6pt; top: 92pt; text-align: right; font-size: 10pt; font-weight: 700; }
+  .authors b { font-family: "Liberation Serif", serif; font-size: 11pt; }
+  .authors span { font-weight: 400; font-size: 8.6pt; color: #444; }
+  .cols { position: absolute; top: 160pt; left: 20pt; right: 20pt; bottom: 58pt; display: flex; gap: 0; }
+  .col { width: 50%; padding: 0 13pt 0 4pt; }
+  .col + .col { border-left: 1.3pt solid #222; padding: 0 4pt 0 14pt; }
+  .pill { display: inline-block; width: 200pt; height: 30pt; border-radius: 15pt; color: #fff; text-align: center;
+          font-size: 14pt; letter-spacing: 7pt; line-height: 30pt; margin: 1pt 0 4pt 4pt; font-weight: 500;
+          background: linear-gradient(90deg, #5e0612 0%, #8a1d30 28%, #b98088 50%, #8a1d30 72%, #5e0612 100%);
+          box-shadow: 0 1pt 1.5pt rgba(0,0,0,.35); }
+  .sec { margin-bottom: 10pt; }
+  h3 { font-size: 11pt; color: var(--m); margin: 8pt 0 3.5pt; }
+  ul { padding-left: 10pt; }
+  li { margin: 2.5pt 0; }
+  li::marker { color: var(--m); }
+  p { margin: 1.5pt 0; }
+  .cap { text-align: center; font-size: 8.2pt; color: #222; margin: 2pt 0 6pt; line-height: 1.3; }
+  .tcap { text-align: center; font-size: 7.2pt; margin: 3pt 0 1.5pt; }
+  img.fig { width: 100%; display: block; }
+  table { width: 100%; border-collapse: collapse; font-size: 8.6pt; line-height: 1.3; margin-bottom: 3pt; }
+  th { background: var(--m); color: #fff; font-weight: 500; padding: 2pt 4pt; border: .7pt solid #333; }
+  td { border: .7pt solid #333; padding: 1.6pt 4pt; vertical-align: middle; }
+  td.k { background: var(--m); color: #fff; text-align: center; white-space: nowrap; }
+  td.c, th.c { text-align: center; }
+  .box { border: 1.1pt solid var(--m); background: #fbf1f3; border-radius: 4pt; padding: 4pt 7pt; margin: 3pt 0 5pt; }
+  .box b { color: var(--m); }
+  .eq { display: flex; align-items: center; justify-content: center; gap: 10pt; margin: 1pt 0; }
+  .eq img { height: 17pt; }
+  .eq span { font: 13pt "Liberation Serif", serif; }
+  .two { display: flex; gap: 7pt; }
+  .two > div { flex: 1; }
+  .refs { font-size: 7pt; line-height: 1.32; columns: 2; column-gap: 10pt; }
+  .refs p { margin: 0 0 1pt; break-inside: avoid; }
+  .contact { font-size: 8pt; margin-top: 3pt; }
+  .foot { position: absolute; left: 0; right: 0; bottom: 12pt; height: 42pt; }
+  .foot .emb { position: absolute; left: 18pt; bottom: 0; height: 40pt; }
+  .foot .wm { position: absolute; left: 82pt; bottom: 2pt; height: 30pt; }
+  .foot .bar { position: absolute; left: 218pt; right: 0; bottom: 2pt; height: 22pt; background: var(--m); color: #fff;
+               font: italic 700 13pt "Liberation Sans", Arial, sans-serif; text-align: right; padding-right: 9pt; line-height: 22pt; }
+  .hl { color: var(--m); font-weight: 700; }
+  .bl { color: var(--b); font-weight: 700; }
+  .small { font-size: 8.6pt; }
+</style>
+</head>
+<body>
+<div class="topbar"><span>Department of Electronic Engineering</span><span>Kyung Hee University, KOREA</span></div>
+
+<div class="head">
+  <img src="assets/khu_emblem.png" alt="">
+  <div class="title">
+    <h1>반복 장면이 있는 양팔 로봇 장기 조작에서<br>과제 진행 정보 제공 방식에 따른 모방학습 정책의 성능·자원 효율 비교</h1>
+    <div class="en">Task-Progress Information for Imitation Policies in Bimanual Long-Horizon Manipulation with Repeated Scenes</div>
+  </div>
+  <div class="authors">
+    박 건 오 <b>2021104164</b> <span>생체의공학과</span> &nbsp;&nbsp;
+    석 다 윗 <b>2021104170</b> <span>생체의공학과</span> &nbsp;&nbsp;
+    <b>WANG YUERU 2023110040</b> <span>전자공학과</span>
+  </div>
+</div>
+
+<div class="cols">
+<!-- ===================== LEFT ===================== -->
+<div class="col">
+  <div class="pill">연구배경</div>
+  <div class="sec">
+    <ul>
+      <li>긴 양팔 작업에는 <b>똑같아 보이는 장면이 반복</b>되지만 그때마다 다음 행동은 다르다. 지금 화면만 보는 모방학습 정책(ACT [1])은 이를 구분하지 못한다.</li>
+      <li>기존 연구 [2, 4–15]는 기억 모듈, 단계 라벨, 긴 문맥 학습법 중 <b>한 가지</b>만 제안한다. 본 연구는 정책에 <b>과제 진행 정보</b>를 주는 33가지 방식을 <b>같은 조건·같은 비용 기준</b>으로 비교한다.</li>
+    </ul>
+  </div>
+
+  <div class="pill">연구방법</div>
+  <div class="sec">
+    <h3>① 실험 조건</h3>
+    <table>
+      <tr><td class="k">로봇·환경</td><td>OMX-F 양팔, Isaac Sim 5.1 / Isaac Lab 2.3, 50 Hz</td></tr>
+      <tr><td class="k">입력·모델</td><td>위 카메라 160×96 + 관절 14개 → ACT (약 49M)</td></tr>
+      <tr><td class="k">데이터·평가</td><td>전문가 시연 300개, 방법마다 같은 시작 조건 100회</td></tr>
+    </table>
+    <h3>② 비교 방법: 기억 11종 × 단계 정보 3종 = 33가지</h3>
+    <ul>
+      <li><span class="bl">기억</span>: 없음 / 관절 1·2·3·4·8초 / 이미지(N초 전 화면) 1·2·3·4·8초</li>
+      <li><span class="hl">단계 정보</span>: 없음 / 단계 입력(번호 추가) / 단계 분할(단계별 정책)</li>
+    </ul>
+    <img class="fig" src="figs/fig_method.jpg" alt="" style="margin-top:3pt">
+    <div class="cap">그림 1. 정책의 입력과 출력. 단계 번호는 집게 쥠·놓음을 세어 학습 없이 추정(정확도 99.8%)</div>
+    <div class="eq"><img src="figs/eq1.jpg" alt="" style="height:22pt"><span>… (1)</span></div>
+    <div class="eq"><img src="figs/eq2.jpg" alt="" style="height:30pt"><span>… (2)</span></div>
+    <p class="small" style="text-align:center">η: 학습 GPU 1시간당 성공률 (효율) · ρ: 지금 화면을 바꿨을 때 오차 증가율 (화면 의존도)</p>
+
+    <h3>③ 두 과제</h3>
+    <table>
+      <tr><th></th><th>과제 1. 큐브 릴레이</th><th>과제 2. 교대 쌓기</th></tr>
+      <tr><td class="k">동작</td><td class="c">큐브 1개 왕복 전달 (4단계)</td><td class="c">큐브 3개 쌓기·해체 (6단계)</td></tr>
+      <tr><td class="k">반복 장면</td><td class="c">①=③: <b>어느 팔</b>이 움직일지</td><td class="c">②=④, ①=⑤: <b>무엇을</b> 집을지</td></tr>
+    </table>
+    <img class="fig" src="figs/fig_task1.jpg" alt="" style="margin-top:4pt">
+    <div class="cap">그림 2. 과제 1 성공 실행. 빨간 테두리 두 장면은 같지만 다음 행동이 다르다.</div>
+    <img class="fig" src="figs/fig_task2.jpg" alt="">
+    <div class="cap">그림 3. 과제 2 성공 실행. 같은 색 테두리끼리 같은 장면이다.</div>
+  </div>
+  <div class="pill">연구결과</div>
+  <div class="sec">
+    <h3>① 33가지 조합의 성공률과 효율</h3>
+    <img class="fig" src="figs/fig_grid.jpg" alt="">
+    <div class="cap">그림 4. 성공률(%)과 효율 η. 노란 테두리: 열별 최고값</div>
+    <h3>② 자원 대비 성공률</h3>
+    <img class="fig" src="figs/fig_cost.jpg" alt="">
+    <div class="cap">그림 5. 학습 비용 묶음별 성공률. 단계 분할은 비슷한 성공률에 비용 약 4배</div>
+  </div>
+</div>
+
+<!-- ===================== RIGHT ===================== -->
+<div class="col">
+  <div class="sec">
+    <h3>③ 기억 길이의 효과</h3>
+    <img class="fig" src="figs/fig_memory.jpg" alt="">
+    <div class="cap">그림 6. 기억 길이에 따른 성공률</div>
+    <ul>
+      <li>기본 정책 <b>1%·5%</b> → 관절 기억 4초 <b>89%·79%</b> (효율 두 과제 모두 1위, 파라미터 +0.7%)</li>
+      <li>기억은 <b>2~4초</b>가 가장 좋고, 8초로 늘리면 대부분 떨어진다.</li>
+    </ul>
+
+    <h3>④ 실패 분석</h3>
+    <img class="fig" src="figs/fig_failtype.jpg" alt="">
+    <div class="cap">그림 7. 방법별 결과 구성 (헷갈림: 몇 단계인지 모름 · 분실: 큐브를 놓치거나 떨어뜨림)</div>
+    <img class="fig" src="figs/fig_fail.jpg" alt="">
+    <div class="cap">그림 8. 기본 정책의 실패. (a)(b) 과제 1 헷갈림, (c)(d) 과제 2 분실</div>
+    <ul>
+      <li>단계 번호는 <b>헷갈림만</b> 없앤다 (과제 1: 77% → 1%, 대신 분실 55%).</li>
+      <li>짧은 관절 기억은 직전 동작과 움직이는 방향을 함께 담아 <b>두 실패를 모두</b> 줄인다.</li>
+    </ul>
+
+    <h3>⑤ 긴 기억이 손해인 이유</h3>
+    <img class="fig" src="figs/fig_memlen.jpg" alt="">
+    <div class="cap">그림 9. (가) 화면 의존도 ρ와 성공률 (나) 과제 2 대조 실험</div>
+    <ul>
+      <li><b>화면을 덜 본다 (copycat [3])</b>: 기억이 길수록 ρ 감소 (969% → 361%), 검증 오차는 같은데 성공률만 79% → 51%</li>
+      <li><b>최근 정보가 묽어진다</b>: 오래된 화면에 2초 전 화면을 더하면 64% → 81%</li>
+      <li><b>단계 분할 + 8초</b>: 기억이 단계 시작 화면에 고정되어 2~31%로 붕괴</li>
+    </ul>
+  </div>
+
+  <div class="pill">결론및토의</div>
+  <div class="sec">
+    <div class="box"><b>결론</b>: 가장 효율적인 과제 진행 정보는 <b>최근 3~4초의 관절값</b>이다. 모델·학습 시간은 그대로 두고 성공률을 1~5% → 79~89%로 올린다.</div>
+    <table>
+      <tr><th>상황</th><th>추천</th></tr>
+      <tr><td>일반적인 경우</td><td>정책 1개 + 관절 기억 3~4초</td></tr>
+      <tr><td>기억을 짧게 써야 함</td><td>단계 번호를 함께 입력 (4% → 89%)</td></tr>
+      <tr><td>성공률 최우선</td><td>이미지 기억 2~3초 + 단계 입력 (87~89%)</td></tr>
+      <tr><td>피할 것</td><td>단계 정보만 주기, 4초 넘는 기억, 단계 분할 + 긴 기억</td></tr>
+    </table>
+    <ul class="small">
+      <li><b>한계</b>: 시뮬레이션·규칙 기반 시연, 과제 2종, 칸당 학습 1회(±8%p)</li>
+      <li><b>후속 연구</b>: 긴 기억 학습법(PTP [5]) 비교, Diffusion Policy, 실제 로봇 검증</li>
+    </ul>
+  </div>
+  <h3 style="margin-top:2pt">참고 문헌</h3>
+  <div class="refs">
+    <p>[1] T. Zhao et al., "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware," RSS 2023.</p>
+    <p>[2] A. Lee et al., "InterACT: Inter-dependency Aware Action Chunking with Hierarchical Attention Transformers for Bimanual Manipulation," CoRL 2024.</p>
+    <p>[3] C. Wen et al., "Fighting Copycat Agents in Behavioral Cloning from Observation Histories," NeurIPS 2020.</p>
+    <p>[4] C. Wen et al., "Keyframe-Focused Visual Imitation Learning," ICML 2021.</p>
+    <p>[5] M. Torne et al., "Learning Long-Context Diffusion Policies via Past-Token Prediction," CoRL 2025.</p>
+    <p>[6] A. Agarwal et al., "Training and Evaluating Diffusion Policies with Long Context Lengths," arXiv 2026.</p>
+    <p>[7] M. Lee et al., "StageACT: Stage-Conditioned Imitation for Robust Humanoid Door Opening," arXiv 2025.</p>
+    <p>[8] "SAGE: State-Aware Guided End-to-End Policy for Multi-Stage Sequential Tasks via Hidden Markov Decision Process," arXiv 2025.</p>
+    <p>[9] "Bi-HIL: Bilateral Control-Based Multimodal Hierarchical Imitation Learning via Subtask-Level Progress Rate and Keyframe Memory," arXiv 2026.</p>
+    <p>[10] M. Koo et al., "HAMLET: Switch your Vision-Language-Action Model into a History-Aware Policy," ICLR 2026.</p>
+    <p>[11] A. Sridhar et al., "MemER: Scaling Up Memory for Robot Control via Experience Retrieval," ICLR 2026.</p>
+    <p>[12] H. Fang et al., "SAM2Act: Integrating Visual Foundation Model with a Memory Architecture for Robotic Manipulation," ICML 2025.</p>
+    <p>[13] Z. Guan et al., "DSSP: Diffusion State Space Policy with Full-History Encoding," arXiv 2026.</p>
+    <p>[14] E. Cherepanov et al., "Memory, Benchmark &amp; Robots (MIKASA-Robo)," ICLR 2026.</p>
+    <p>[15] "RoboMME: Robotic Benchmark for Memory-Augmented Manipulation Evaluation," arXiv 2026.</p>
+  </div>
+  <div class="contact"><b>Contact Information</b>&nbsp;&nbsp; GEONOH PARK: E-mail: pgo9481@khu.ac.kr</div>
+</div>
+</div>
+
+<div class="foot">
+  <img class="emb" src="assets/khu_emblem.png" alt="">
+  <img class="wm" src="assets/bme-008.jpg" alt="">
+  <div class="bar">Electronic Engineering</div>
+</div>
+</body>
+</html>
