@@ -5,8 +5,10 @@
 **경희대학교 전자공학과 졸업 프로젝트 (2026.11)** · 지도교수: 김동한 교수님 · 공동 연구: 박건오, 석다윗, WANG YUERU
 [연구 요약 PDF](docs/research_summary.pdf) · [논문 PDF](docs/thesis.pdf) · [포스터 PDF](docs/poster.pdf)
 
-![Task 1: base policy vs joint memory](assets/task1_fail_vs_success.gif)
-*과제 1 (4배속). 왼쪽: 기본 정책은 받침대에 놓은 큐브를 왼팔이 다시 가져가는 동작을 반복합니다. 오른쪽: 최근 4초의 관절값을 추가한 정책은 오른팔이 이어받아 왕복을 끝냅니다.*
+<p align="center">
+  <img src="assets/task1_fail_vs_success.gif" width="800" alt="Task 1: base policy vs joint memory"><br>
+  <sub>과제 1 (4배속). 왼쪽: 기본 정책은 받침대에 놓은 큐브를 왼팔이 다시 가져가는 동작을 반복합니다. 오른쪽: 최근 4초의 관절값을 추가한 정책은 오른팔이 이어받아 왕복을 끝냅니다.</sub>
+</p>
 
 ---
 
@@ -94,6 +96,7 @@
 ### 실패 유형
 
 ![Outcome breakdown](assets/outcome_breakdown.jpg)
+
 ![Base policy failures](assets/base_failures.jpg)
 
 ## Practical Recommendations
